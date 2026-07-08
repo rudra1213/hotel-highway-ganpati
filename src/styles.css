@@ -1,0 +1,132 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-maroon: var(--maroon);
+  --color-maroon-deep: var(--maroon-deep);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-warm-white: var(--warm-white);
+  --color-dark-gray: var(--dark-gray);
+  --font-display: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+:root {
+  --radius: 0.875rem;
+
+  --maroon: #7a1f2b;
+  --maroon-deep: #571018;
+  --gold: #c9a24c;
+  --gold-soft: #e6c988;
+  --warm-white: #faf6f0;
+  --dark-gray: #1f1f1f;
+
+  --background: #faf6f0;
+  --foreground: #1f1f1f;
+  --card: #ffffff;
+  --card-foreground: #1f1f1f;
+  --popover: #ffffff;
+  --popover-foreground: #1f1f1f;
+  --primary: #7a1f2b;
+  --primary-foreground: #faf6f0;
+  --secondary: #f3ece1;
+  --secondary-foreground: #1f1f1f;
+  --muted: #f0e9dc;
+  --muted-foreground: #6b6157;
+  --accent: #c9a24c;
+  --accent-foreground: #1f1f1f;
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: #faf6f0;
+  --border: #e7ddcb;
+  --input: #e7ddcb;
+  --ring: #c9a24c;
+}
+
+.dark {
+  --background: #171012;
+  --foreground: #faf6f0;
+  --card: #1f1517;
+  --card-foreground: #faf6f0;
+  --popover: #1f1517;
+  --popover-foreground: #faf6f0;
+  --primary: #c9a24c;
+  --primary-foreground: #1f1f1f;
+  --secondary: #2a1c1f;
+  --secondary-foreground: #faf6f0;
+  --muted: #2a1c1f;
+  --muted-foreground: #b8ab97;
+  --accent: #7a1f2b;
+  --accent-foreground: #faf6f0;
+  --border: rgba(255, 255, 255, 0.1);
+  --input: rgba(255, 255, 255, 0.15);
+  --ring: #c9a24c;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+}
+
+@utility glass {
+  background: color-mix(in oklab, white 12%, transparent);
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  border: 1px solid color-mix(in oklab, white 18%, transparent);
+}
+
+@utility glass-dark {
+  background: color-mix(in oklab, black 40%, transparent);
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  border: 1px solid color-mix(in oklab, white 10%, transparent);
+}
+
+@utility text-gradient-gold {
+  background: linear-gradient(120deg, #e6c988 0%, #c9a24c 50%, #a37f30 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
