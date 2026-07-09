@@ -8,7 +8,7 @@ import {
   ArrowUp,
 } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
-import logo from "@/assets/images/logo.jpg";
+import logo from "@/assets/images/logo.webp";
 
 export function Footer() {
   return (
@@ -22,27 +22,21 @@ export function Footer() {
 
           <div>
 
-            <div className="flex items-center gap-4">
-
-              <img
-                src={logo}
-                alt="Hotel Highway Ganpati"
-                className="h-16 w-16 rounded-full object-cover border-2 border-gold"
-              />
-
-              <div>
-
-                <h2 className="font-display text-2xl font-bold text-white">
-                  Hotel Highway Ganpati
-                </h2>
-
-                <p className="text-gold text-sm tracking-[0.25em] uppercase">
-                  Premium Highway Stay
-                </p>
-
-              </div>
-
-            </div>
+           <div className="flex items-center gap-4">
+  <img
+    src={logo}
+    alt="Hotel Highway Ganpati"
+    className="h-20 w-20 object-contain drop-shadow-[0_0_12px_rgba(212,175,55,0.35)]"
+  />
+  <div>
+    <h2 className="font-display text-2xl font-bold text-white">
+      Hotel Highway Ganpati
+    </h2>
+    <p className="text-gold text-sm tracking-[0.25em] uppercase">
+      Premium Highway Stay
+    </p>
+  </div>
+</div>
 
             <p className="mt-6 leading-8 text-white/70">
 

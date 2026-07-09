@@ -3,11 +3,11 @@ import { motion } from "framer-motion";
 import { Wind, Users, BedDouble, Tv, Phone } from "lucide-react";
 import { Layout } from "@/components/Layout";
 import { PageHeader } from "@/components/PageHeader";
-import room1 from "@/assets/images/roomac.jpg";
-import room2 from "@/assets/images/familydeluxroom.jpg";
-import reception from "@/assets/images/reception.jpg";
+import room1 from "@/assets/images/roomac.webp";
+import room2 from "@/assets/images/familydeluxroom.webp";
+import reception from "@/assets/images/reception.webp";
 import { FaWhatsapp } from "react-icons/fa";
-import roomNonAc from "@/assets/images/roomnonac.jpg";
+import roomNonAc from "@/assets/images/roomnonac.webp";
 import { BookNowButton } from "@/components/BookNowButton";
 
 

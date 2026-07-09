@@ -3,8 +3,8 @@
       import { motion, AnimatePresence } from "framer-motion";
       import { Layout } from "@/components/Layout";
       import { PageHeader } from "@/components/PageHeader";
-      import restaurant1 from "@/assets/images/restaurants.jpg";
-      import restaurant2 from "@/assets/images/restaurants1.jpg";
+      import restaurant1 from "@/assets/images/restaurants.webp";
+      import restaurant2 from "@/assets/images/restaurants1.webp";
       import { Leaf, Utensils, Users, Clock } from "lucide-react";
       import menu1 from "@/assets/menu/menu1.jpg";
       import menu2 from "@/assets/menu/menu2.jpg";
@@ -241,6 +241,8 @@
       <img
 
       src={dish.image}
+
+      alt={dish.title}
 
       className="h-full w-full object-cover transition duration-700 group-hover:scale-110"
 
@@ -487,6 +489,8 @@
       <img
 
       src={restaurant2}
+
+      alt="Hotel Highway Ganpati dining area"
 
       className="rounded-[36px] shadow-2xl object-cover h-[650px] w-full"
 
@@ -1047,6 +1051,8 @@
       <img
 
       src={selectedImage}
+
+      alt="Menu enlarged view"
 
       className="max-h-[90vh] max-w-[95vw] rounded-[28px] shadow-[0_20px_80px_rgba(0,0,0,.5)]"
 

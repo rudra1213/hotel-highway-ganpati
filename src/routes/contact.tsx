@@ -6,7 +6,7 @@ import { FaWhatsapp } from "react-icons/fa";
 import { Layout } from "@/components/Layout";
 import { PageHeader } from "@/components/PageHeader";
 
-import reception from "@/assets/images/reception.jpg";
+import reception from "@/assets/images/reception.webp";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({

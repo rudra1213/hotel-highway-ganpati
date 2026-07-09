@@ -1,4 +1,4 @@
-          import { createFileRoute } from "@tanstack/react-router";
+    import { createFileRoute } from "@tanstack/react-router";
           import { motion } from "framer-motion";
           import { FaWhatsapp } from "react-icons/fa";
 
@@ -6,10 +6,10 @@
           import { PageHeader } from "@/components/PageHeader";
           import { BookNowButton } from "@/components/BookNowButton";
 
-          import reception from "@/assets/images/reception.jpg";
-          import exterior from "@/assets/images/exterior.jpg";
-          import restaurant1 from "@/assets/images/restaurants.jpg";
-          import room1 from "@/assets/images/roomac.jpg";
+          import reception from "@/assets/images/reception.webp";
+          import exterior from "@/assets/images/exterior.webp";
+          import restaurant1 from "@/assets/images/restaurants.webp";
+          import room1 from "@/assets/images/roomac.webp";
 
           import {
             Heart,
@@ -564,11 +564,10 @@ and premium hospitality.
 <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
 
 {[
-exterior,
-reception,
-room1,
-restaurant1
-
+{ src: exterior, label: "Hotel Exterior" },
+{ src: reception, label: "Reception" },
+{ src: room1, label: "Luxury AC Room" },
+{ src: restaurant1, label: "Restaurant" },
 ].map((img,index)=>(
 
 <motion.div
@@ -604,7 +603,9 @@ className="overflow-hidden rounded-[28px] shadow-xl"
 
 <img
 
-src={img}
+src={img.src}
+
+alt={img.label}
 
 className="h-72 w-full object-cover transition duration-700 hover:scale-110"
 
